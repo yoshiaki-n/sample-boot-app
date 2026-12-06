@@ -41,7 +41,7 @@
 </td>
 <td>
 <div class="infoBox" id="duration">
-<div class="counter">0.951s</div>
+<div class="counter">0.687s</div>
 <p>duration</p>
 </div>
 </td>
@@ -81,13 +81,13 @@
 <tr>
 <td class="success">会員情報取得API: ログイン後に自分の情報を取得できること</td>
 <td class="success">testLoginAndGetMe()</td>
-<td class="success">0.628s</td>
+<td class="success">0.484s</td>
 <td class="success">passed</td>
 </tr>
 <tr>
 <td class="success">会員登録API: 正常に登録でき、DBに保存されること</td>
 <td class="success">testRegister()</td>
-<td class="success">0.323s</td>
+<td class="success">0.203s</td>
 <td class="success">passed</td>
 </tr>
 </table>
@@ -95,21 +95,21 @@
 <div class="tab">
 <h2>Standard output</h2>
 <span class="code">
-<pre id="class-stdout">2026-12-05 22:10:01.042  INFO 3394 --- [    Test worker] t.c.s.AnnotationConfigContextLoaderUtils : [,] Could not detect default configuration classes for test class [com.example.samplebootapp.presentation.user.api.MemberControllerIntegrationTest]: MemberControllerIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
-2026-12-05 22:10:01.070  INFO 3394 --- [    Test worker] .b.t.c.SpringBootTestContextBootstrapper : [,] Found @SpringBootConfiguration com.example.samplebootapp.SpringBootAppApplication for test class com.example.samplebootapp.presentation.user.api.MemberControllerIntegrationTest
-2026-12-05 22:10:01.255 DEBUG 3394 --- [    Test worker] c.e.s.i.user.mapper.MemberMapper.insert  : [6b148bb97ab1d86448f5b0ac6254dad7,eea2f232ed285fb2] ==&gt;  Preparing: INSERT INTO user_members (id, name, email, password) VALUES (?, ?, ?, ?)
-2026-12-05 22:10:01.256 DEBUG 3394 --- [    Test worker] c.e.s.i.user.mapper.MemberMapper.insert  : [6b148bb97ab1d86448f5b0ac6254dad7,eea2f232ed285fb2] ==&gt; Parameters: 01a24841-cba7-714b-8809-64dfb8183a66(String), テスト太郎(String), taro@example.com(String), $2a$10$TvzQRUBv8xL45AO9k.w2yuDQloelgyMgAA/mf5s1.asId9uqyO82i(String)
-2026-12-05 22:10:01.257 DEBUG 3394 --- [    Test worker] c.e.s.i.user.mapper.MemberMapper.insert  : [6b148bb97ab1d86448f5b0ac6254dad7,eea2f232ed285fb2] &lt;==    Updates: 1
-2026-12-05 22:10:01.530 DEBUG 3394 --- [    Test worker] c.e.s.i.u.m.MemberMapper.findByEmail     : [6b148bb90ddb15d983e6826369dbf71b,cf63ef8c8e6a218a] ==&gt;  Preparing: SELECT * FROM user_members WHERE email = ?
-2026-12-05 22:10:01.531 DEBUG 3394 --- [    Test worker] c.e.s.i.u.m.MemberMapper.findByEmail     : [6b148bb90ddb15d983e6826369dbf71b,cf63ef8c8e6a218a] ==&gt; Parameters: taro@example.com(String)
-2026-12-05 22:10:01.534 DEBUG 3394 --- [    Test worker] c.e.s.i.u.m.MemberMapper.findByEmail     : [6b148bb90ddb15d983e6826369dbf71b,cf63ef8c8e6a218a] &lt;==      Total: 1
-2026-12-05 22:10:01.679 DEBUG 3394 --- [    Test worker] c.e.s.p.s.JsonAuthenticationFilter       : [6b148bb90ddb15d983e6826369dbf71b,cf63ef8c8e6a218a] Set SecurityContextHolder to UsernamePasswordAuthenticationToken [Principal=com.example.samplebootapp.application.security.MemberUserDetails@1b5c7b81, Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=127.0.0.1, SessionId=null], Granted Authorities=[ROLE_MEMBER, FactorGrantedAuthority [authority=FACTOR_PASSWORD, issuedAt=2026-12-05T22:10:01.678800362Z]]]
-2026-12-05 22:10:01.686 DEBUG 3394 --- [    Test worker] c.e.s.i.u.mapper.MemberMapper.findById   : [6b148bb98cae0fae72f8f281cb8596f4,28989c5dff719821] ==&gt;  Preparing: SELECT * FROM user_members WHERE id = ?
-2026-12-05 22:10:01.686 DEBUG 3394 --- [    Test worker] c.e.s.i.u.mapper.MemberMapper.findById   : [6b148bb98cae0fae72f8f281cb8596f4,28989c5dff719821] ==&gt; Parameters: 01a24841-cba7-714b-8809-64dfb8183a66(String)
-2026-12-05 22:10:01.687 DEBUG 3394 --- [    Test worker] c.e.s.i.u.mapper.MemberMapper.findById   : [6b148bb98cae0fae72f8f281cb8596f4,28989c5dff719821] &lt;==      Total: 1
-2026-12-05 22:10:01.851 DEBUG 3394 --- [    Test worker] c.e.s.i.user.mapper.MemberMapper.insert  : [6b148bb977a5ffe9b95fb3c67a4a4085,a5699bda0f3dba22] ==&gt;  Preparing: INSERT INTO user_members (id, name, email, password) VALUES (?, ?, ?, ?)
-2026-12-05 22:10:01.851 DEBUG 3394 --- [    Test worker] c.e.s.i.user.mapper.MemberMapper.insert  : [6b148bb977a5ffe9b95fb3c67a4a4085,a5699bda0f3dba22] ==&gt; Parameters: 01a24841-cdfa-7731-a276-0154b940210f(String), テスト花子(String), hanako@example.com(String), $2a$10$C1XmJf3WnJEIKPf7neqPAOef6ACreHXYSKSda27zwNaBL88ukPoOC(String)
-2026-12-05 22:10:01.853 DEBUG 3394 --- [    Test worker] c.e.s.i.user.mapper.MemberMapper.insert  : [6b148bb977a5ffe9b95fb3c67a4a4085,a5699bda0f3dba22] &lt;==    Updates: 1
+<pre id="class-stdout">2026-12-06 22:15:49.661  INFO 3121 --- [    Test worker] t.c.s.AnnotationConfigContextLoaderUtils : [,] Could not detect default configuration classes for test class [com.example.samplebootapp.presentation.user.api.MemberControllerIntegrationTest]: MemberControllerIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-06 22:15:49.697  INFO 3121 --- [    Test worker] .b.t.c.SpringBootTestContextBootstrapper : [,] Found @SpringBootConfiguration com.example.samplebootapp.SpringBootAppApplication for test class com.example.samplebootapp.presentation.user.api.MemberControllerIntegrationTest
+2026-12-06 22:15:49.852 DEBUG 3121 --- [    Test worker] c.e.s.i.user.mapper.MemberMapper.insert  : [6b15de958140b032ada5e26e4532050a,df1b92e9679ac4d8] ==&gt;  Preparing: INSERT INTO user_members (id, name, email, password) VALUES (?, ?, ?, ?)
+2026-12-06 22:15:49.853 DEBUG 3121 --- [    Test worker] c.e.s.i.user.mapper.MemberMapper.insert  : [6b15de958140b032ada5e26e4532050a,df1b92e9679ac4d8] ==&gt; Parameters: 01a24d6d-795b-71f9-aaf5-746323eed2ce(String), テスト太郎(String), taro@example.com(String), $2a$10$k7QVC7VlXQ9h6NxoMheOjur.ssnAXwSzi0cfwBuBl0DwwHz0L4udK(String)
+2026-12-06 22:15:49.854 DEBUG 3121 --- [    Test worker] c.e.s.i.user.mapper.MemberMapper.insert  : [6b15de958140b032ada5e26e4532050a,df1b92e9679ac4d8] &lt;==    Updates: 1
+2026-12-06 22:15:50.071 DEBUG 3121 --- [    Test worker] c.e.s.i.u.m.MemberMapper.findByEmail     : [6b15de95387a281031b676de68d82d69,be3e085c2ca2a6fb] ==&gt;  Preparing: SELECT * FROM user_members WHERE email = ?
+2026-12-06 22:15:50.072 DEBUG 3121 --- [    Test worker] c.e.s.i.u.m.MemberMapper.findByEmail     : [6b15de95387a281031b676de68d82d69,be3e085c2ca2a6fb] ==&gt; Parameters: taro@example.com(String)
+2026-12-06 22:15:50.074 DEBUG 3121 --- [    Test worker] c.e.s.i.u.m.MemberMapper.findByEmail     : [6b15de95387a281031b676de68d82d69,be3e085c2ca2a6fb] &lt;==      Total: 1
+2026-12-06 22:15:50.160 DEBUG 3121 --- [    Test worker] c.e.s.p.s.JsonAuthenticationFilter       : [6b15de95387a281031b676de68d82d69,be3e085c2ca2a6fb] Set SecurityContextHolder to UsernamePasswordAuthenticationToken [Principal=com.example.samplebootapp.application.security.MemberUserDetails@1906c92f, Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=127.0.0.1, SessionId=null], Granted Authorities=[ROLE_MEMBER, FactorGrantedAuthority [authority=FACTOR_PASSWORD, issuedAt=2026-12-06T22:15:50.159607358Z]]]
+2026-12-06 22:15:50.170 DEBUG 3121 --- [    Test worker] c.e.s.i.u.mapper.MemberMapper.findById   : [6b15de9638b0b394e2f89013f2e225af,aa5d022b842934c8] ==&gt;  Preparing: SELECT * FROM user_members WHERE id = ?
+2026-12-06 22:15:50.173 DEBUG 3121 --- [    Test worker] c.e.s.i.u.mapper.MemberMapper.findById   : [6b15de9638b0b394e2f89013f2e225af,aa5d022b842934c8] ==&gt; Parameters: 01a24d6d-795b-71f9-aaf5-746323eed2ce(String)
+2026-12-06 22:15:50.175 DEBUG 3121 --- [    Test worker] c.e.s.i.u.mapper.MemberMapper.findById   : [6b15de9638b0b394e2f89013f2e225af,aa5d022b842934c8] &lt;==      Total: 1
+2026-12-06 22:15:50.277 DEBUG 3121 --- [    Test worker] c.e.s.i.user.mapper.MemberMapper.insert  : [6b15de96201ca59d039172f2c7b79062,c961b86c55f15965] ==&gt;  Preparing: INSERT INTO user_members (id, name, email, password) VALUES (?, ?, ?, ?)
+2026-12-06 22:15:50.278 DEBUG 3121 --- [    Test worker] c.e.s.i.user.mapper.MemberMapper.insert  : [6b15de96201ca59d039172f2c7b79062,c961b86c55f15965] ==&gt; Parameters: 01a24d6d-7b05-7076-a113-b3879372c35d(String), テスト花子(String), hanako@example.com(String), $2a$10$LWe6Gx4jpHK6/VSLZajUYudvlacuW1/klx8kogwiRQc6cOecOIYRO(String)
+2026-12-06 22:15:50.279 DEBUG 3121 --- [    Test worker] c.e.s.i.user.mapper.MemberMapper.insert  : [6b15de96201ca59d039172f2c7b79062,c961b86c55f15965] &lt;==    Updates: 1
 </pre>
 <button class="clipboard-copy-btn" aria-label="Copy to clipboard" data-copy-element-id="class-stdout">Copy</button>
 </span>
@@ -122,7 +122,7 @@
 <input id="line-wrapping-toggle" type="checkbox" autocomplete="off"/>
 </label>
 </div>Generated by 
-<a href="https://www.gradle.org">Gradle 9.2.1</a> at Dec 5, 2026, 10:10:02 PM</p>
+<a href="https://www.gradle.org">Gradle 9.2.1</a> at Dec 6, 2026, 10:15:51 PM</p>
 </div>
 </div>
 </body>
