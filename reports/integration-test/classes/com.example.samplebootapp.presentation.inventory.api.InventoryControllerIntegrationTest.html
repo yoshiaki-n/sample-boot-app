@@ -41,7 +41,7 @@
 </td>
 <td>
 <div class="infoBox" id="duration">
-<div class="counter">0.836s</div>
+<div class="counter">1.217s</div>
 <p>duration</p>
 </div>
 </td>
@@ -84,31 +84,31 @@
 <tr>
 <td class="success">在庫数確認API: 存在する商品の在庫数を取得できること</td>
 <td class="success">getQuantity()</td>
-<td class="success">0.056s</td>
+<td class="success">0.057s</td>
 <td class="success">passed</td>
 </tr>
 <tr>
 <td class="success">在庫数確認API: 存在しない商品の場合は404エラー</td>
 <td class="success">getQuantityNotFound()</td>
-<td class="success">0.041s</td>
+<td class="success">0.033s</td>
 <td class="success">passed</td>
 </tr>
 <tr>
 <td class="success">在庫引き当てAPI: 在庫引き当てができること</td>
 <td class="success">reserve()</td>
-<td class="success">0.244s</td>
+<td class="success">0.417s</td>
 <td class="success">passed</td>
 </tr>
 <tr>
 <td class="success">在庫引き当てAPI: 在庫不足の場合はエラーになること</td>
 <td class="success">reserveInsufficientStock()</td>
-<td class="success">0.457s</td>
+<td class="success">0.648s</td>
 <td class="success">passed</td>
 </tr>
 <tr>
 <td class="success">在庫引き当てAPI: 楽観ロックエラーが発生した場合は409 Conflictになること</td>
 <td class="success">reserveOptimisticLockError()</td>
-<td class="success">0.038s</td>
+<td class="success">0.062s</td>
 <td class="success">passed</td>
 </tr>
 </table>
@@ -116,8 +116,8 @@
 <div class="tab">
 <h2>Standard output</h2>
 <span class="code">
-<pre id="class-stdout">2026-12-13 05:49:42.977  INFO 3109 --- [    Test worker] t.c.s.AnnotationConfigContextLoaderUtils : [,] Could not detect default configuration classes for test class [com.example.samplebootapp.presentation.inventory.api.InventoryControllerIntegrationTest]: InventoryControllerIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
-2026-12-13 05:49:42.999  INFO 3109 --- [    Test worker] .b.t.c.SpringBootTestContextBootstrapper : [,] Found @SpringBootConfiguration com.example.samplebootapp.SpringBootAppApplication for test class com.example.samplebootapp.presentation.inventory.api.InventoryControllerIntegrationTest
+<pre id="class-stdout">2026-12-14 05:27:15.666  INFO 3334 --- [    Test worker] t.c.s.AnnotationConfigContextLoaderUtils : [,] Could not detect default configuration classes for test class [com.example.samplebootapp.presentation.inventory.api.InventoryControllerIntegrationTest]: InventoryControllerIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-14 05:27:15.694  INFO 3334 --- [    Test worker] .b.t.c.SpringBootTestContextBootstrapper : [,] Found @SpringBootConfiguration com.example.samplebootapp.SpringBootAppApplication for test class com.example.samplebootapp.presentation.inventory.api.InventoryControllerIntegrationTest
 
   .   ____          _            __ _ _
  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
@@ -128,47 +128,47 @@
 
  :: Spring Boot ::                (v4.0.1)
 
-2026-12-13 05:49:43.056  INFO 3109 --- [    Test worker] p.i.a.InventoryControllerIntegrationTest : [,] Starting InventoryControllerIntegrationTest using Java 17.0.21.1 with PID 3109 (started by runner in /home/runner/work/sample-boot-app/sample-boot-app)
-2026-12-13 05:49:43.056 DEBUG 3109 --- [    Test worker] p.i.a.InventoryControllerIntegrationTest : [,] Running with Spring Boot v4.0.1, Spring v7.0.2
-2026-12-13 05:49:43.056  INFO 3109 --- [    Test worker] p.i.a.InventoryControllerIntegrationTest : [,] The following 1 profile is active: &quot;dev&quot;
-2026-12-13 05:49:43.408  WARN 3109 --- [    Test worker] o.m.s.mapper.ClassPathMapperScanner      : [,] Skipping MapperFactoryBean with name 'orderMapper' and 'com.example.samplebootapp.infrastructure.datasource.order.OrderMapper' mapperInterface. Bean already defined with the same name!
-2026-12-13 05:49:43.408  WARN 3109 --- [    Test worker] o.m.s.mapper.ClassPathMapperScanner      : [,] Skipping MapperFactoryBean with name 'inventoryMapper' and 'com.example.samplebootapp.infrastructure.inventory.datasource.InventoryMapper' mapperInterface. Bean already defined with the same name!
-2026-12-13 05:49:43.408  WARN 3109 --- [    Test worker] o.m.s.mapper.ClassPathMapperScanner      : [,] Skipping MapperFactoryBean with name 'cartMapper' and 'com.example.samplebootapp.infrastructure.order.mapper.CartMapper' mapperInterface. Bean already defined with the same name!
-2026-12-13 05:49:43.408  WARN 3109 --- [    Test worker] o.m.s.mapper.ClassPathMapperScanner      : [,] Skipping MapperFactoryBean with name 'categoryMapper' and 'com.example.samplebootapp.infrastructure.product.datasource.CategoryMapper' mapperInterface. Bean already defined with the same name!
-2026-12-13 05:49:43.408  WARN 3109 --- [    Test worker] o.m.s.mapper.ClassPathMapperScanner      : [,] Skipping MapperFactoryBean with name 'productMapper' and 'com.example.samplebootapp.infrastructure.product.datasource.ProductMapper' mapperInterface. Bean already defined with the same name!
-2026-12-13 05:49:43.408  WARN 3109 --- [    Test worker] o.m.s.mapper.ClassPathMapperScanner      : [,] Skipping MapperFactoryBean with name 'memberMapper' and 'com.example.samplebootapp.infrastructure.user.mapper.MemberMapper' mapperInterface. Bean already defined with the same name!
-2026-12-13 05:49:43.408  WARN 3109 --- [    Test worker] o.m.s.mapper.ClassPathMapperScanner      : [,] No MyBatis mapper was found in '[com.example.samplebootapp.infrastructure]' package. Please check your configuration.
-2026-12-13 05:49:43.412  INFO 3109 --- [    Test worker] o.s.cloud.context.scope.GenericScope     : [,] BeanFactory id=1e500df6-84a1-3514-9a50-a3e9503103b5
-2026-12-13 05:49:43.983  INFO 3109 --- [    Test worker] r$InitializeUserDetailsManagerConfigurer : [,] Global AuthenticationManager configured with UserDetailsService bean with name memberUserDetailsService
-2026-12-13 05:49:44.492  INFO 3109 --- [    Test worker] o.s.b.t.m.w.SpringBootMockServletContext : [,] Initializing Spring TestDispatcherServlet ''
-2026-12-13 05:49:44.492  INFO 3109 --- [    Test worker] o.s.t.web.servlet.TestDispatcherServlet  : [,] Initializing Servlet ''
-2026-12-13 05:49:44.496  INFO 3109 --- [    Test worker] o.s.b.a.e.web.EndpointLinksResolver      : [,] Exposing 3 endpoints beneath base path '/actuator'
-2026-12-13 05:49:44.506  INFO 3109 --- [    Test worker] o.s.t.web.servlet.TestDispatcherServlet  : [,] Completed initialization in 13 ms
-2026-12-13 05:49:44.579  INFO 3109 --- [    Test worker] p.i.a.InventoryControllerIntegrationTest : [,] Started InventoryControllerIntegrationTest in 1.576 seconds (process running for 9.935)
-2026-12-13 05:49:44.596  INFO 3109 --- [    Test worker] com.zaxxer.hikari.HikariDataSource       : [,] SpringHikariCP - Starting...
-2026-12-13 05:49:44.635  INFO 3109 --- [    Test worker] com.zaxxer.hikari.pool.HikariPool        : [,] SpringHikariCP - Added connection org.postgresql.jdbc.PgConnection@7b75d369
-2026-12-13 05:49:44.636  INFO 3109 --- [    Test worker] com.zaxxer.hikari.HikariDataSource       : [,] SpringHikariCP - Start completed.
-2026-12-13 05:49:45.018 DEBUG 3109 --- [    Test worker] c.e.s.i.i.d.I.findByProductId            : [6b1e31f88e5e4824d760603ea8042692,3911634d1e1eb369] ==&gt;  Preparing: SELECT product_id, quantity, version FROM inventory_inventories WHERE product_id = ?
-2026-12-13 05:49:45.018 DEBUG 3109 --- [    Test worker] c.e.s.i.i.d.I.findByProductId            : [6b1e31f88e5e4824d760603ea8042692,3911634d1e1eb369] ==&gt; Parameters: 01a26df3-3348-7618-b5c0-3036c8430214(String)
-2026-12-13 05:49:45.022 DEBUG 3109 --- [    Test worker] c.e.s.i.i.d.I.findByProductId            : [6b1e31f88e5e4824d760603ea8042692,3911634d1e1eb369] &lt;==      Total: 1
-2026-12-13 05:49:45.065 DEBUG 3109 --- [    Test worker] c.e.s.i.i.d.I.findByProductId            : [6b1e31f987f5be8b27cc81a35f1db23d,e61f8de1363a56cb] ==&gt;  Preparing: SELECT product_id, quantity, version FROM inventory_inventories WHERE product_id = ?
-2026-12-13 05:49:45.066 DEBUG 3109 --- [    Test worker] c.e.s.i.i.d.I.findByProductId            : [6b1e31f987f5be8b27cc81a35f1db23d,e61f8de1363a56cb] ==&gt; Parameters: unknown-id(String)
-2026-12-13 05:49:45.067 DEBUG 3109 --- [    Test worker] c.e.s.i.i.d.I.findByProductId            : [6b1e31f987f5be8b27cc81a35f1db23d,e61f8de1363a56cb] &lt;==      Total: 0
-2026-12-13 05:49:45.110 DEBUG 3109 --- [    Test worker] c.e.s.i.i.d.I.findByProductId            : [6b1e31f92c9e97bc4b4dc797fc4b2f34,891ed39bbd5e91fe] ==&gt;  Preparing: SELECT product_id, quantity, version FROM inventory_inventories WHERE product_id = ?
-2026-12-13 05:49:45.114 DEBUG 3109 --- [    Test worker] c.e.s.i.i.d.I.findByProductId            : [6b1e31f92c9e97bc4b4dc797fc4b2f34,891ed39bbd5e91fe] ==&gt; Parameters: 01a26df3-350b-7753-afec-c2612fb4b6d6(String)
-2026-12-13 05:49:45.116 DEBUG 3109 --- [    Test worker] c.e.s.i.i.d.I.findByProductId            : [6b1e31f92c9e97bc4b4dc797fc4b2f34,891ed39bbd5e91fe] &lt;==      Total: 1
-2026-12-13 05:49:45.163 DEBUG 3109 --- [    Test worker] c.e.s.i.i.d.I.findByProductId            : [6b1e31f93cbe8523c07f77ec4864e6de,71c39eab9beaf71f] ==&gt;  Preparing: SELECT product_id, quantity, version FROM inventory_inventories WHERE product_id = ?
-2026-12-13 05:49:45.163 DEBUG 3109 --- [    Test worker] c.e.s.i.i.d.I.findByProductId            : [6b1e31f93cbe8523c07f77ec4864e6de,71c39eab9beaf71f] ==&gt; Parameters: 01a26df3-3541-753d-bc98-b9f7421e84b9(String)
-2026-12-13 05:49:45.164 DEBUG 3109 --- [    Test worker] c.e.s.i.i.d.I.findByProductId            : [6b1e31f93cbe8523c07f77ec4864e6de,71c39eab9beaf71f] &lt;==      Total: 1
-2026-12-13 05:49:45.166 DEBUG 3109 --- [    Test worker] c.e.s.i.i.d.InventoryMapper.update       : [6b1e31f93cbe8523c07f77ec4864e6de,71c39eab9beaf71f] ==&gt;  Preparing: UPDATE inventory_inventories SET quantity = ?, version = version + 1 WHERE product_id = ? AND version = ?
-2026-12-13 05:49:45.167 DEBUG 3109 --- [    Test worker] c.e.s.i.i.d.InventoryMapper.update       : [6b1e31f93cbe8523c07f77ec4864e6de,71c39eab9beaf71f] ==&gt; Parameters: 90(Integer), 01a26df3-3541-753d-bc98-b9f7421e84b9(String), 0(Long)
-2026-12-13 05:49:45.167 DEBUG 3109 --- [    Test worker] c.e.s.i.i.d.InventoryMapper.update       : [6b1e31f93cbe8523c07f77ec4864e6de,71c39eab9beaf71f] &lt;==    Updates: 1
-2026-12-13 05:49:45.414 DEBUG 3109 --- [    Test worker] c.e.s.i.i.d.I.findByProductId            : [6b1e31f9b3562c7699a3d0848a9457dc,ae576285d60f0374] ==&gt;  Preparing: SELECT product_id, quantity, version FROM inventory_inventories WHERE product_id = ?
-2026-12-13 05:49:45.415 DEBUG 3109 --- [    Test worker] c.e.s.i.i.d.I.findByProductId            : [6b1e31f9b3562c7699a3d0848a9457dc,ae576285d60f0374] ==&gt; Parameters: 01a26df3-3633-77f9-9b49-8a1cb2bc5246(String)
-2026-12-13 05:49:45.416 DEBUG 3109 --- [    Test worker] c.e.s.i.i.d.I.findByProductId            : [6b1e31f9b3562c7699a3d0848a9457dc,ae576285d60f0374] &lt;==      Total: 1
-2026-12-13 05:49:45.417 DEBUG 3109 --- [    Test worker] c.e.s.i.i.d.InventoryMapper.update       : [6b1e31f9b3562c7699a3d0848a9457dc,ae576285d60f0374] ==&gt;  Preparing: UPDATE inventory_inventories SET quantity = ?, version = version + 1 WHERE product_id = ? AND version = ?
-2026-12-13 05:49:45.418 DEBUG 3109 --- [    Test worker] c.e.s.i.i.d.InventoryMapper.update       : [6b1e31f9b3562c7699a3d0848a9457dc,ae576285d60f0374] ==&gt; Parameters: 90(Integer), 01a26df3-3633-77f9-9b49-8a1cb2bc5246(String), 0(Long)
-2026-12-13 05:49:45.418 DEBUG 3109 --- [    Test worker] c.e.s.i.i.d.InventoryMapper.update       : [6b1e31f9b3562c7699a3d0848a9457dc,ae576285d60f0374] &lt;==    Updates: 0
+2026-12-14 05:27:15.771  INFO 3334 --- [    Test worker] p.i.a.InventoryControllerIntegrationTest : [,] Starting InventoryControllerIntegrationTest using Java 17.0.21.1 with PID 3334 (started by runner in /home/runner/work/sample-boot-app/sample-boot-app)
+2026-12-14 05:27:15.772 DEBUG 3334 --- [    Test worker] p.i.a.InventoryControllerIntegrationTest : [,] Running with Spring Boot v4.0.1, Spring v7.0.2
+2026-12-14 05:27:15.772  INFO 3334 --- [    Test worker] p.i.a.InventoryControllerIntegrationTest : [,] The following 1 profile is active: &quot;dev&quot;
+2026-12-14 05:27:16.208  WARN 3334 --- [    Test worker] o.m.s.mapper.ClassPathMapperScanner      : [,] Skipping MapperFactoryBean with name 'orderMapper' and 'com.example.samplebootapp.infrastructure.datasource.order.OrderMapper' mapperInterface. Bean already defined with the same name!
+2026-12-14 05:27:16.209  WARN 3334 --- [    Test worker] o.m.s.mapper.ClassPathMapperScanner      : [,] Skipping MapperFactoryBean with name 'inventoryMapper' and 'com.example.samplebootapp.infrastructure.inventory.datasource.InventoryMapper' mapperInterface. Bean already defined with the same name!
+2026-12-14 05:27:16.209  WARN 3334 --- [    Test worker] o.m.s.mapper.ClassPathMapperScanner      : [,] Skipping MapperFactoryBean with name 'cartMapper' and 'com.example.samplebootapp.infrastructure.order.mapper.CartMapper' mapperInterface. Bean already defined with the same name!
+2026-12-14 05:27:16.209  WARN 3334 --- [    Test worker] o.m.s.mapper.ClassPathMapperScanner      : [,] Skipping MapperFactoryBean with name 'categoryMapper' and 'com.example.samplebootapp.infrastructure.product.datasource.CategoryMapper' mapperInterface. Bean already defined with the same name!
+2026-12-14 05:27:16.209  WARN 3334 --- [    Test worker] o.m.s.mapper.ClassPathMapperScanner      : [,] Skipping MapperFactoryBean with name 'productMapper' and 'com.example.samplebootapp.infrastructure.product.datasource.ProductMapper' mapperInterface. Bean already defined with the same name!
+2026-12-14 05:27:16.209  WARN 3334 --- [    Test worker] o.m.s.mapper.ClassPathMapperScanner      : [,] Skipping MapperFactoryBean with name 'memberMapper' and 'com.example.samplebootapp.infrastructure.user.mapper.MemberMapper' mapperInterface. Bean already defined with the same name!
+2026-12-14 05:27:16.210  WARN 3334 --- [    Test worker] o.m.s.mapper.ClassPathMapperScanner      : [,] No MyBatis mapper was found in '[com.example.samplebootapp.infrastructure]' package. Please check your configuration.
+2026-12-14 05:27:16.216  INFO 3334 --- [    Test worker] o.s.cloud.context.scope.GenericScope     : [,] BeanFactory id=1e500df6-84a1-3514-9a50-a3e9503103b5
+2026-12-14 05:27:17.188  INFO 3334 --- [    Test worker] r$InitializeUserDetailsManagerConfigurer : [,] Global AuthenticationManager configured with UserDetailsService bean with name memberUserDetailsService
+2026-12-14 05:27:17.792  INFO 3334 --- [    Test worker] o.s.b.t.m.w.SpringBootMockServletContext : [,] Initializing Spring TestDispatcherServlet ''
+2026-12-14 05:27:17.793  INFO 3334 --- [    Test worker] o.s.t.web.servlet.TestDispatcherServlet  : [,] Initializing Servlet ''
+2026-12-14 05:27:17.798  INFO 3334 --- [    Test worker] o.s.b.a.e.web.EndpointLinksResolver      : [,] Exposing 3 endpoints beneath base path '/actuator'
+2026-12-14 05:27:17.810  INFO 3334 --- [    Test worker] o.s.t.web.servlet.TestDispatcherServlet  : [,] Completed initialization in 17 ms
+2026-12-14 05:27:17.890  INFO 3334 --- [    Test worker] p.i.a.InventoryControllerIntegrationTest : [,] Started InventoryControllerIntegrationTest in 2.19 seconds (process running for 13.921)
+2026-12-14 05:27:17.918  INFO 3334 --- [    Test worker] com.zaxxer.hikari.HikariDataSource       : [,] SpringHikariCP - Starting...
+2026-12-14 05:27:17.955  INFO 3334 --- [    Test worker] com.zaxxer.hikari.pool.HikariPool        : [,] SpringHikariCP - Added connection org.postgresql.jdbc.PgConnection@eaf83af
+2026-12-14 05:27:17.957  INFO 3334 --- [    Test worker] com.zaxxer.hikari.HikariDataSource       : [,] SpringHikariCP - Start completed.
+2026-12-14 05:27:18.503 DEBUG 3334 --- [    Test worker] c.e.s.i.i.d.I.findByProductId            : [6b1f7e3631e33199fd2e8d32aac76158,60fa9a4c09425266] ==&gt;  Preparing: SELECT product_id, quantity, version FROM inventory_inventories WHERE product_id = ?
+2026-12-14 05:27:18.505 DEBUG 3334 --- [    Test worker] c.e.s.i.i.d.I.findByProductId            : [6b1f7e3631e33199fd2e8d32aac76158,60fa9a4c09425266] ==&gt; Parameters: 01a27305-02db-7024-b6ea-69ef05b431a6(String)
+2026-12-14 05:27:18.512 DEBUG 3334 --- [    Test worker] c.e.s.i.i.d.I.findByProductId            : [6b1f7e3631e33199fd2e8d32aac76158,60fa9a4c09425266] &lt;==      Total: 1
+2026-12-14 05:27:18.577 DEBUG 3334 --- [    Test worker] c.e.s.i.i.d.I.findByProductId            : [6b1f7e36055215955c03541d4b3e87d3,3274d89d657caf49] ==&gt;  Preparing: SELECT product_id, quantity, version FROM inventory_inventories WHERE product_id = ?
+2026-12-14 05:27:18.578 DEBUG 3334 --- [    Test worker] c.e.s.i.i.d.I.findByProductId            : [6b1f7e36055215955c03541d4b3e87d3,3274d89d657caf49] ==&gt; Parameters: unknown-id(String)
+2026-12-14 05:27:18.579 DEBUG 3334 --- [    Test worker] c.e.s.i.i.d.I.findByProductId            : [6b1f7e36055215955c03541d4b3e87d3,3274d89d657caf49] &lt;==      Total: 0
+2026-12-14 05:27:18.616 DEBUG 3334 --- [    Test worker] c.e.s.i.i.d.I.findByProductId            : [6b1f7e361adb4d3fdb56a70c6a062732,9cd6a01d6ac74be8] ==&gt;  Preparing: SELECT product_id, quantity, version FROM inventory_inventories WHERE product_id = ?
+2026-12-14 05:27:18.617 DEBUG 3334 --- [    Test worker] c.e.s.i.i.d.I.findByProductId            : [6b1f7e361adb4d3fdb56a70c6a062732,9cd6a01d6ac74be8] ==&gt; Parameters: 01a27305-0544-72d6-9002-898f76c945e2(String)
+2026-12-14 05:27:18.618 DEBUG 3334 --- [    Test worker] c.e.s.i.i.d.I.findByProductId            : [6b1f7e361adb4d3fdb56a70c6a062732,9cd6a01d6ac74be8] &lt;==      Total: 1
+2026-12-14 05:27:18.679 DEBUG 3334 --- [    Test worker] c.e.s.i.i.d.I.findByProductId            : [6b1f7e367bafe79c55fe5bbf498e33c4,ac2a96ba17a619d5] ==&gt;  Preparing: SELECT product_id, quantity, version FROM inventory_inventories WHERE product_id = ?
+2026-12-14 05:27:18.682 DEBUG 3334 --- [    Test worker] c.e.s.i.i.d.I.findByProductId            : [6b1f7e367bafe79c55fe5bbf498e33c4,ac2a96ba17a619d5] ==&gt; Parameters: 01a27305-0585-7444-a1ee-8a911b54b7d7(String)
+2026-12-14 05:27:18.683 DEBUG 3334 --- [    Test worker] c.e.s.i.i.d.I.findByProductId            : [6b1f7e367bafe79c55fe5bbf498e33c4,ac2a96ba17a619d5] &lt;==      Total: 1
+2026-12-14 05:27:18.689 DEBUG 3334 --- [    Test worker] c.e.s.i.i.d.InventoryMapper.update       : [6b1f7e367bafe79c55fe5bbf498e33c4,ac2a96ba17a619d5] ==&gt;  Preparing: UPDATE inventory_inventories SET quantity = ?, version = version + 1 WHERE product_id = ? AND version = ?
+2026-12-14 05:27:18.691 DEBUG 3334 --- [    Test worker] c.e.s.i.i.d.InventoryMapper.update       : [6b1f7e367bafe79c55fe5bbf498e33c4,ac2a96ba17a619d5] ==&gt; Parameters: 90(Integer), 01a27305-0585-7444-a1ee-8a911b54b7d7(String), 0(Long)
+2026-12-14 05:27:18.693 DEBUG 3334 --- [    Test worker] c.e.s.i.i.d.InventoryMapper.update       : [6b1f7e367bafe79c55fe5bbf498e33c4,ac2a96ba17a619d5] &lt;==    Updates: 1
+2026-12-14 05:27:19.107 DEBUG 3334 --- [    Test worker] c.e.s.i.i.d.I.findByProductId            : [6b1f7e37c9fd0ac89ad08552217410af,e56be88143d51974] ==&gt;  Preparing: SELECT product_id, quantity, version FROM inventory_inventories WHERE product_id = ?
+2026-12-14 05:27:19.108 DEBUG 3334 --- [    Test worker] c.e.s.i.i.d.I.findByProductId            : [6b1f7e37c9fd0ac89ad08552217410af,e56be88143d51974] ==&gt; Parameters: 01a27305-0724-70e1-9f2f-8a048baf9b1c(String)
+2026-12-14 05:27:19.110 DEBUG 3334 --- [    Test worker] c.e.s.i.i.d.I.findByProductId            : [6b1f7e37c9fd0ac89ad08552217410af,e56be88143d51974] &lt;==      Total: 1
+2026-12-14 05:27:19.112 DEBUG 3334 --- [    Test worker] c.e.s.i.i.d.InventoryMapper.update       : [6b1f7e37c9fd0ac89ad08552217410af,e56be88143d51974] ==&gt;  Preparing: UPDATE inventory_inventories SET quantity = ?, version = version + 1 WHERE product_id = ? AND version = ?
+2026-12-14 05:27:19.113 DEBUG 3334 --- [    Test worker] c.e.s.i.i.d.InventoryMapper.update       : [6b1f7e37c9fd0ac89ad08552217410af,e56be88143d51974] ==&gt; Parameters: 90(Integer), 01a27305-0724-70e1-9f2f-8a048baf9b1c(String), 0(Long)
+2026-12-14 05:27:19.113 DEBUG 3334 --- [    Test worker] c.e.s.i.i.d.InventoryMapper.update       : [6b1f7e37c9fd0ac89ad08552217410af,e56be88143d51974] &lt;==    Updates: 0
 </pre>
 <button class="clipboard-copy-btn" aria-label="Copy to clipboard" data-copy-element-id="class-stdout">Copy</button>
 </span>
@@ -176,7 +176,7 @@
 <div class="tab">
 <h2>Standard error</h2>
 <span class="code">
-<pre id="class-stderr">05:49:43,046 |-WARN in ch.qos.logback.core.model.processor.AppenderModelHandler - Appender named [ASYNC_CONSOLE] not referenced. Skipping further processing.
+<pre id="class-stderr">05:27:15,757 |-WARN in ch.qos.logback.core.model.processor.AppenderModelHandler - Appender named [ASYNC_CONSOLE] not referenced. Skipping further processing.
 </pre>
 <button class="clipboard-copy-btn" aria-label="Copy to clipboard" data-copy-element-id="class-stderr">Copy</button>
 </span>
@@ -189,7 +189,7 @@
 <input id="line-wrapping-toggle" type="checkbox" autocomplete="off"/>
 </label>
 </div>Generated by 
-<a href="https://www.gradle.org">Gradle 9.2.1</a> at Dec 13, 2026, 5:49:47 AM</p>
+<a href="https://www.gradle.org">Gradle 9.2.1</a> at Dec 14, 2026, 5:27:21 AM</p>
 </div>
 </div>
 </body>
