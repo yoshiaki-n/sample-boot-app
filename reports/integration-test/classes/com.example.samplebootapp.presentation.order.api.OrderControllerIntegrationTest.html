@@ -41,7 +41,7 @@
 </td>
 <td>
 <div class="infoBox" id="duration">
-<div class="counter">0.166s</div>
+<div class="counter">0.154s</div>
 <p>duration</p>
 </div>
 </td>
@@ -81,25 +81,25 @@
 <tr>
 <td class="success">注文詳細取得_他人の注文は取得できない</td>
 <td class="success">get_notFound_accessingOtherUsersOrder()</td>
-<td class="success">0.023s</td>
+<td class="success">0.016s</td>
 <td class="success">passed</td>
 </tr>
 <tr>
 <td class="success">注文詳細取得_正常系</td>
 <td class="success">get_success()</td>
-<td class="success">0.042s</td>
+<td class="success">0.046s</td>
 <td class="success">passed</td>
 </tr>
 <tr>
 <td class="success">注文履歴取得_正常系</td>
 <td class="success">list_success()</td>
-<td class="success">0.024s</td>
+<td class="success">0.022s</td>
 <td class="success">passed</td>
 </tr>
 <tr>
 <td class="success">注文確定_正常に注文が作成され在庫が減りカートが空になる</td>
 <td class="success">placeOrder_success()</td>
-<td class="success">0.077s</td>
+<td class="success">0.070s</td>
 <td class="success">passed</td>
 </tr>
 </table>
@@ -107,68 +107,68 @@
 <div class="tab">
 <h2>Standard output</h2>
 <span class="code">
-<pre id="class-stdout">2026-12-16 07:18:04.014  INFO 3039 --- [    Test worker] t.c.s.AnnotationConfigContextLoaderUtils : [,] Could not detect default configuration classes for test class [com.example.samplebootapp.presentation.order.api.OrderControllerIntegrationTest]: OrderControllerIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
-2026-12-16 07:18:04.023  INFO 3039 --- [    Test worker] .b.t.c.SpringBootTestContextBootstrapper : [,] Found @SpringBootConfiguration com.example.samplebootapp.SpringBootAppApplication for test class com.example.samplebootapp.presentation.order.api.OrderControllerIntegrationTest
-2026-12-16 07:18:04.047 DEBUG 3039 --- [    Test worker] c.e.s.i.d.o.O.selectByIdAndUserId        : [6b223b2cfdb7f554c01e40d7f3fb6539,dd521e10f42d8186] ==&gt;  Preparing: SELECT o.id, o.user_id, o.status, o.total_amount, o.ordered_at, oi.product_id, oi.product_name, oi.price, oi.quantity FROM order_orders o JOIN order_order_items oi ON o.id = oi.order_id WHERE o.id = ? AND o.user_id = ?
-2026-12-16 07:18:04.047 DEBUG 3039 --- [    Test worker] c.e.s.i.d.o.O.selectByIdAndUserId        : [6b223b2cfdb7f554c01e40d7f3fb6539,dd521e10f42d8186] ==&gt; Parameters: ord-detail-1(String), test-user-order-detail(String)
-2026-12-16 07:18:04.051 DEBUG 3039 --- [    Test worker] c.e.s.i.d.o.O.selectByIdAndUserId        : [6b223b2cfdb7f554c01e40d7f3fb6539,dd521e10f42d8186] &lt;==      Total: 1
-2026-12-16 07:18:04.080 DEBUG 3039 --- [    Test worker] c.e.s.i.o.m.CartMapper.findByUserId      : [,] ==&gt;  Preparing: SELECT id, user_id FROM order_carts WHERE user_id = ?
-2026-12-16 07:18:04.081 DEBUG 3039 --- [    Test worker] c.e.s.i.o.m.CartMapper.findByUserId      : [,] ==&gt; Parameters: test-user-order(String)
-2026-12-16 07:18:04.081 DEBUG 3039 --- [    Test worker] c.e.s.i.o.m.CartMapper.findByUserId      : [,] &lt;==      Total: 0
-2026-12-16 07:18:04.081 DEBUG 3039 --- [    Test worker] c.e.s.i.o.mapper.CartMapper.insertCart   : [,] ==&gt;  Preparing: INSERT INTO order_carts (id, user_id) VALUES (?, ?)
-2026-12-16 07:18:04.082 DEBUG 3039 --- [    Test worker] c.e.s.i.o.mapper.CartMapper.insertCart   : [,] ==&gt; Parameters: 01a27db7-2430-71cf-85ac-fa56270b510c(String), test-user-order(String)
-2026-12-16 07:18:04.082 DEBUG 3039 --- [    Test worker] c.e.s.i.o.mapper.CartMapper.insertCart   : [,] &lt;==    Updates: 1
-2026-12-16 07:18:04.082 DEBUG 3039 --- [    Test worker] c.e.s.i.o.m.CartMapper.deleteCartItems   : [,] ==&gt;  Preparing: DELETE FROM order_cart_items WHERE cart_id = ?
-2026-12-16 07:18:04.083 DEBUG 3039 --- [    Test worker] c.e.s.i.o.m.CartMapper.deleteCartItems   : [,] ==&gt; Parameters: 01a27db7-2430-71cf-85ac-fa56270b510c(String)
-2026-12-16 07:18:04.083 DEBUG 3039 --- [    Test worker] c.e.s.i.o.m.CartMapper.deleteCartItems   : [,] &lt;==    Updates: 0
-2026-12-16 07:18:04.083 DEBUG 3039 --- [    Test worker] c.e.s.i.o.m.CartMapper.insertCartItem    : [,] ==&gt;  Preparing: INSERT INTO order_cart_items (cart_id, product_id, quantity) VALUES (?, ?, ?)
-2026-12-16 07:18:04.083 DEBUG 3039 --- [    Test worker] c.e.s.i.o.m.CartMapper.insertCartItem    : [,] ==&gt; Parameters: 01a27db7-2430-71cf-85ac-fa56270b510c(String), prod-order-1(String), 2(Integer)
-2026-12-16 07:18:04.084 DEBUG 3039 --- [    Test worker] c.e.s.i.o.m.CartMapper.insertCartItem    : [,] &lt;==    Updates: 1
-2026-12-16 07:18:04.088 DEBUG 3039 --- [    Test worker] c.e.s.i.o.m.CartMapper.findByUserId      : [6b223b2c736f2404844455492d526ca9,92a2394c9629f9ca] ==&gt;  Preparing: SELECT id, user_id FROM order_carts WHERE user_id = ?
-2026-12-16 07:18:04.088 DEBUG 3039 --- [    Test worker] c.e.s.i.o.m.CartMapper.findByUserId      : [6b223b2c736f2404844455492d526ca9,92a2394c9629f9ca] ==&gt; Parameters: test-user-order(String)
-2026-12-16 07:18:04.089 DEBUG 3039 --- [    Test worker] c.e.s.i.o.m.C.findItemsByCartId          : [6b223b2c736f2404844455492d526ca9,92a2394c9629f9ca] ====&gt;  Preparing: SELECT product_id, quantity FROM order_cart_items WHERE cart_id = ?
-2026-12-16 07:18:04.089 DEBUG 3039 --- [    Test worker] c.e.s.i.o.m.C.findItemsByCartId          : [6b223b2c736f2404844455492d526ca9,92a2394c9629f9ca] ====&gt; Parameters: 01a27db7-2430-71cf-85ac-fa56270b510c(String)
-2026-12-16 07:18:04.090 DEBUG 3039 --- [    Test worker] c.e.s.i.o.m.C.findItemsByCartId          : [6b223b2c736f2404844455492d526ca9,92a2394c9629f9ca] &lt;====      Total: 1
-2026-12-16 07:18:04.090 DEBUG 3039 --- [    Test worker] c.e.s.i.o.m.CartMapper.findByUserId      : [6b223b2c736f2404844455492d526ca9,92a2394c9629f9ca] &lt;==      Total: 1
-2026-12-16 07:18:04.091 DEBUG 3039 --- [    Test worker] c.e.s.i.p.d.ProductMapper.findById       : [6b223b2c736f2404844455492d526ca9,92a2394c9629f9ca] ==&gt;  Preparing: SELECT id, name, description, price_amount, category_id FROM product_products WHERE id = ?
-2026-12-16 07:18:04.091 DEBUG 3039 --- [    Test worker] c.e.s.i.p.d.ProductMapper.findById       : [6b223b2c736f2404844455492d526ca9,92a2394c9629f9ca] ==&gt; Parameters: prod-order-1(String)
-2026-12-16 07:18:04.092 DEBUG 3039 --- [    Test worker] c.e.s.i.p.d.ProductMapper.findById       : [6b223b2c736f2404844455492d526ca9,92a2394c9629f9ca] &lt;==      Total: 1
-2026-12-16 07:18:04.093 DEBUG 3039 --- [    Test worker] c.e.s.i.i.d.I.findByProductId            : [6b223b2c736f2404844455492d526ca9,92a2394c9629f9ca] ==&gt;  Preparing: SELECT product_id, quantity, version FROM inventory_inventories WHERE product_id = ?
-2026-12-16 07:18:04.093 DEBUG 3039 --- [    Test worker] c.e.s.i.i.d.I.findByProductId            : [6b223b2c736f2404844455492d526ca9,92a2394c9629f9ca] ==&gt; Parameters: prod-order-1(String)
-2026-12-16 07:18:04.094 DEBUG 3039 --- [    Test worker] c.e.s.i.i.d.I.findByProductId            : [6b223b2c736f2404844455492d526ca9,92a2394c9629f9ca] &lt;==      Total: 1
-2026-12-16 07:18:04.095 DEBUG 3039 --- [    Test worker] c.e.s.i.i.d.InventoryMapper.update       : [6b223b2c736f2404844455492d526ca9,92a2394c9629f9ca] ==&gt;  Preparing: UPDATE inventory_inventories SET quantity = ?, version = version + 1 WHERE product_id = ? AND version = ?
-2026-12-16 07:18:04.095 DEBUG 3039 --- [    Test worker] c.e.s.i.i.d.InventoryMapper.update       : [6b223b2c736f2404844455492d526ca9,92a2394c9629f9ca] ==&gt; Parameters: 8(Integer), prod-order-1(String), 1(Long)
-2026-12-16 07:18:04.096 DEBUG 3039 --- [    Test worker] c.e.s.i.i.d.InventoryMapper.update       : [6b223b2c736f2404844455492d526ca9,92a2394c9629f9ca] &lt;==    Updates: 1
-2026-12-16 07:18:04.098 DEBUG 3039 --- [    Test worker] c.e.s.i.d.order.OrderMapper.insertOrder  : [6b223b2c736f2404844455492d526ca9,92a2394c9629f9ca] ==&gt;  Preparing: INSERT INTO order_orders (id, user_id, status, total_amount, ordered_at) VALUES (?, ?, ?, ?, ?)
-2026-12-16 07:18:04.099 DEBUG 3039 --- [    Test worker] c.e.s.i.d.order.OrderMapper.insertOrder  : [6b223b2c736f2404844455492d526ca9,92a2394c9629f9ca] ==&gt; Parameters: 341cf2d6-4f0d-4a07-b348-490ca51acc22(String), test-user-order(String), ORDERED(String), 2000(Integer), 2026-12-16T07:18:04.098395448(LocalDateTime)
-2026-12-16 07:18:04.100 DEBUG 3039 --- [    Test worker] c.e.s.i.d.order.OrderMapper.insertOrder  : [6b223b2c736f2404844455492d526ca9,92a2394c9629f9ca] &lt;==    Updates: 1
-2026-12-16 07:18:04.102 DEBUG 3039 --- [    Test worker] c.e.s.i.d.o.O.insertOrderItems           : [6b223b2c736f2404844455492d526ca9,92a2394c9629f9ca] ==&gt;  Preparing: INSERT INTO order_order_items (order_id, product_id, product_name, price, quantity) VALUES (?, ?, ?, ?, ?)
-2026-12-16 07:18:04.103 DEBUG 3039 --- [    Test worker] c.e.s.i.d.o.O.insertOrderItems           : [6b223b2c736f2404844455492d526ca9,92a2394c9629f9ca] ==&gt; Parameters: 341cf2d6-4f0d-4a07-b348-490ca51acc22(String), prod-order-1(String), Order Test Product(String), 1000(Integer), 2(Integer)
-2026-12-16 07:18:04.103 DEBUG 3039 --- [    Test worker] c.e.s.i.d.o.O.insertOrderItems           : [6b223b2c736f2404844455492d526ca9,92a2394c9629f9ca] &lt;==    Updates: 1
-2026-12-16 07:18:04.104 DEBUG 3039 --- [    Test worker] c.e.s.i.o.m.CartMapper.findByUserId      : [6b223b2c736f2404844455492d526ca9,92a2394c9629f9ca] ==&gt;  Preparing: SELECT id, user_id FROM order_carts WHERE user_id = ?
-2026-12-16 07:18:04.104 DEBUG 3039 --- [    Test worker] c.e.s.i.o.m.CartMapper.findByUserId      : [6b223b2c736f2404844455492d526ca9,92a2394c9629f9ca] ==&gt; Parameters: test-user-order(String)
-2026-12-16 07:18:04.105 DEBUG 3039 --- [    Test worker] c.e.s.i.o.m.C.findItemsByCartId          : [6b223b2c736f2404844455492d526ca9,92a2394c9629f9ca] ====&gt;  Preparing: SELECT product_id, quantity FROM order_cart_items WHERE cart_id = ?
-2026-12-16 07:18:04.105 DEBUG 3039 --- [    Test worker] c.e.s.i.o.m.C.findItemsByCartId          : [6b223b2c736f2404844455492d526ca9,92a2394c9629f9ca] ====&gt; Parameters: 01a27db7-2430-71cf-85ac-fa56270b510c(String)
-2026-12-16 07:18:04.106 DEBUG 3039 --- [    Test worker] c.e.s.i.o.m.C.findItemsByCartId          : [6b223b2c736f2404844455492d526ca9,92a2394c9629f9ca] &lt;====      Total: 1
-2026-12-16 07:18:04.106 DEBUG 3039 --- [    Test worker] c.e.s.i.o.m.CartMapper.findByUserId      : [6b223b2c736f2404844455492d526ca9,92a2394c9629f9ca] &lt;==      Total: 1
-2026-12-16 07:18:04.106 DEBUG 3039 --- [    Test worker] c.e.s.i.o.m.CartMapper.deleteCartItems   : [6b223b2c736f2404844455492d526ca9,92a2394c9629f9ca] ==&gt;  Preparing: DELETE FROM order_cart_items WHERE cart_id = ?
-2026-12-16 07:18:04.107 DEBUG 3039 --- [    Test worker] c.e.s.i.o.m.CartMapper.deleteCartItems   : [6b223b2c736f2404844455492d526ca9,92a2394c9629f9ca] ==&gt; Parameters: 01a27db7-2430-71cf-85ac-fa56270b510c(String)
-2026-12-16 07:18:04.107 DEBUG 3039 --- [    Test worker] c.e.s.i.o.m.CartMapper.deleteCartItems   : [6b223b2c736f2404844455492d526ca9,92a2394c9629f9ca] &lt;==    Updates: 1
-2026-12-16 07:18:04.112 DEBUG 3039 --- [    Test worker] c.e.s.i.i.d.I.findByProductId            : [,] ==&gt;  Preparing: SELECT product_id, quantity, version FROM inventory_inventories WHERE product_id = ?
-2026-12-16 07:18:04.112 DEBUG 3039 --- [    Test worker] c.e.s.i.i.d.I.findByProductId            : [,] ==&gt; Parameters: prod-order-1(String)
-2026-12-16 07:18:04.113 DEBUG 3039 --- [    Test worker] c.e.s.i.i.d.I.findByProductId            : [,] &lt;==      Total: 1
-2026-12-16 07:18:04.113 DEBUG 3039 --- [    Test worker] c.e.s.i.o.m.CartMapper.findByUserId      : [,] ==&gt;  Preparing: SELECT id, user_id FROM order_carts WHERE user_id = ?
-2026-12-16 07:18:04.113 DEBUG 3039 --- [    Test worker] c.e.s.i.o.m.CartMapper.findByUserId      : [,] ==&gt; Parameters: test-user-order(String)
-2026-12-16 07:18:04.114 DEBUG 3039 --- [    Test worker] c.e.s.i.o.m.C.findItemsByCartId          : [,] ====&gt;  Preparing: SELECT product_id, quantity FROM order_cart_items WHERE cart_id = ?
-2026-12-16 07:18:04.114 DEBUG 3039 --- [    Test worker] c.e.s.i.o.m.C.findItemsByCartId          : [,] ====&gt; Parameters: 01a27db7-2430-71cf-85ac-fa56270b510c(String)
-2026-12-16 07:18:04.115 DEBUG 3039 --- [    Test worker] c.e.s.i.o.m.C.findItemsByCartId          : [,] &lt;====      Total: 0
-2026-12-16 07:18:04.116 DEBUG 3039 --- [    Test worker] c.e.s.i.o.m.CartMapper.findByUserId      : [,] &lt;==      Total: 1
-2026-12-16 07:18:04.167 DEBUG 3039 --- [    Test worker] c.e.s.i.d.o.O.selectByIdAndUserId        : [6b223b2cb4a2a53b6f252248b2734295,b65f724062c5fadf] ==&gt;  Preparing: SELECT o.id, o.user_id, o.status, o.total_amount, o.ordered_at, oi.product_id, oi.product_name, oi.price, oi.quantity FROM order_orders o JOIN order_order_items oi ON o.id = oi.order_id WHERE o.id = ? AND o.user_id = ?
-2026-12-16 07:18:04.169 DEBUG 3039 --- [    Test worker] c.e.s.i.d.o.O.selectByIdAndUserId        : [6b223b2cb4a2a53b6f252248b2734295,b65f724062c5fadf] ==&gt; Parameters: ord-other-1(String), test-user-other(String)
-2026-12-16 07:18:04.170 DEBUG 3039 --- [    Test worker] c.e.s.i.d.o.O.selectByIdAndUserId        : [6b223b2cb4a2a53b6f252248b2734295,b65f724062c5fadf] &lt;==      Total: 0
-2026-12-16 07:18:04.189 DEBUG 3039 --- [    Test worker] c.e.s.i.d.o.OrderMapper.selectByUserId   : [6b223b2cb2a1f67d3b703f7119094c71,19713603e2a558ea] ==&gt;  Preparing: SELECT o.id, o.user_id, o.status, o.total_amount, o.ordered_at, oi.product_id, oi.product_name, oi.price, oi.quantity FROM order_orders o JOIN order_order_items oi ON o.id = oi.order_id WHERE o.user_id = ? ORDER BY o.ordered_at DESC
-2026-12-16 07:18:04.190 DEBUG 3039 --- [    Test worker] c.e.s.i.d.o.OrderMapper.selectByUserId   : [6b223b2cb2a1f67d3b703f7119094c71,19713603e2a558ea] ==&gt; Parameters: test-user-order-list(String)
-2026-12-16 07:18:04.192 DEBUG 3039 --- [    Test worker] c.e.s.i.d.o.OrderMapper.selectByUserId   : [6b223b2cb2a1f67d3b703f7119094c71,19713603e2a558ea] &lt;==      Total: 1
+<pre id="class-stdout">2026-12-17 19:32:06.093  INFO 3071 --- [    Test worker] t.c.s.AnnotationConfigContextLoaderUtils : [,] Could not detect default configuration classes for test class [com.example.samplebootapp.presentation.order.api.OrderControllerIntegrationTest]: OrderControllerIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-17 19:32:06.104  INFO 3071 --- [    Test worker] .b.t.c.SpringBootTestContextBootstrapper : [,] Found @SpringBootConfiguration com.example.samplebootapp.SpringBootAppApplication for test class com.example.samplebootapp.presentation.order.api.OrderControllerIntegrationTest
+2026-12-17 19:32:06.130 DEBUG 3071 --- [    Test worker] c.e.s.i.d.o.O.selectByIdAndUserId        : [6b2438b6ddf2dda9d54eb7871f3bad93,0dd104af4e2d5557] ==&gt;  Preparing: SELECT o.id, o.user_id, o.status, o.total_amount, o.ordered_at, oi.product_id, oi.product_name, oi.price, oi.quantity FROM order_orders o JOIN order_order_items oi ON o.id = oi.order_id WHERE o.id = ? AND o.user_id = ?
+2026-12-17 19:32:06.131 DEBUG 3071 --- [    Test worker] c.e.s.i.d.o.O.selectByIdAndUserId        : [6b2438b6ddf2dda9d54eb7871f3bad93,0dd104af4e2d5557] ==&gt; Parameters: ord-detail-1(String), test-user-order-detail(String)
+2026-12-17 19:32:06.135 DEBUG 3071 --- [    Test worker] c.e.s.i.d.o.O.selectByIdAndUserId        : [6b2438b6ddf2dda9d54eb7871f3bad93,0dd104af4e2d5557] &lt;==      Total: 1
+2026-12-17 19:32:06.165 DEBUG 3071 --- [    Test worker] c.e.s.i.o.m.CartMapper.findByUserId      : [,] ==&gt;  Preparing: SELECT id, user_id FROM order_carts WHERE user_id = ?
+2026-12-17 19:32:06.166 DEBUG 3071 --- [    Test worker] c.e.s.i.o.m.CartMapper.findByUserId      : [,] ==&gt; Parameters: test-user-order(String)
+2026-12-17 19:32:06.167 DEBUG 3071 --- [    Test worker] c.e.s.i.o.m.CartMapper.findByUserId      : [,] &lt;==      Total: 0
+2026-12-17 19:32:06.167 DEBUG 3071 --- [    Test worker] c.e.s.i.o.mapper.CartMapper.insertCart   : [,] ==&gt;  Preparing: INSERT INTO order_carts (id, user_id) VALUES (?, ?)
+2026-12-17 19:32:06.167 DEBUG 3071 --- [    Test worker] c.e.s.i.o.mapper.CartMapper.insertCart   : [,] ==&gt; Parameters: 01a2857d-8795-738b-90ba-3592252ff9fb(String), test-user-order(String)
+2026-12-17 19:32:06.168 DEBUG 3071 --- [    Test worker] c.e.s.i.o.mapper.CartMapper.insertCart   : [,] &lt;==    Updates: 1
+2026-12-17 19:32:06.168 DEBUG 3071 --- [    Test worker] c.e.s.i.o.m.CartMapper.deleteCartItems   : [,] ==&gt;  Preparing: DELETE FROM order_cart_items WHERE cart_id = ?
+2026-12-17 19:32:06.169 DEBUG 3071 --- [    Test worker] c.e.s.i.o.m.CartMapper.deleteCartItems   : [,] ==&gt; Parameters: 01a2857d-8795-738b-90ba-3592252ff9fb(String)
+2026-12-17 19:32:06.171 DEBUG 3071 --- [    Test worker] c.e.s.i.o.m.CartMapper.deleteCartItems   : [,] &lt;==    Updates: 0
+2026-12-17 19:32:06.172 DEBUG 3071 --- [    Test worker] c.e.s.i.o.m.CartMapper.insertCartItem    : [,] ==&gt;  Preparing: INSERT INTO order_cart_items (cart_id, product_id, quantity) VALUES (?, ?, ?)
+2026-12-17 19:32:06.172 DEBUG 3071 --- [    Test worker] c.e.s.i.o.m.CartMapper.insertCartItem    : [,] ==&gt; Parameters: 01a2857d-8795-738b-90ba-3592252ff9fb(String), prod-order-1(String), 2(Integer)
+2026-12-17 19:32:06.173 DEBUG 3071 --- [    Test worker] c.e.s.i.o.m.CartMapper.insertCartItem    : [,] &lt;==    Updates: 1
+2026-12-17 19:32:06.177 DEBUG 3071 --- [    Test worker] c.e.s.i.o.m.CartMapper.findByUserId      : [6b2438b6afd187fb4ced8a9ba99f986a,f0746e03912a7bea] ==&gt;  Preparing: SELECT id, user_id FROM order_carts WHERE user_id = ?
+2026-12-17 19:32:06.177 DEBUG 3071 --- [    Test worker] c.e.s.i.o.m.CartMapper.findByUserId      : [6b2438b6afd187fb4ced8a9ba99f986a,f0746e03912a7bea] ==&gt; Parameters: test-user-order(String)
+2026-12-17 19:32:06.178 DEBUG 3071 --- [    Test worker] c.e.s.i.o.m.C.findItemsByCartId          : [6b2438b6afd187fb4ced8a9ba99f986a,f0746e03912a7bea] ====&gt;  Preparing: SELECT product_id, quantity FROM order_cart_items WHERE cart_id = ?
+2026-12-17 19:32:06.179 DEBUG 3071 --- [    Test worker] c.e.s.i.o.m.C.findItemsByCartId          : [6b2438b6afd187fb4ced8a9ba99f986a,f0746e03912a7bea] ====&gt; Parameters: 01a2857d-8795-738b-90ba-3592252ff9fb(String)
+2026-12-17 19:32:06.179 DEBUG 3071 --- [    Test worker] c.e.s.i.o.m.C.findItemsByCartId          : [6b2438b6afd187fb4ced8a9ba99f986a,f0746e03912a7bea] &lt;====      Total: 1
+2026-12-17 19:32:06.180 DEBUG 3071 --- [    Test worker] c.e.s.i.o.m.CartMapper.findByUserId      : [6b2438b6afd187fb4ced8a9ba99f986a,f0746e03912a7bea] &lt;==      Total: 1
+2026-12-17 19:32:06.181 DEBUG 3071 --- [    Test worker] c.e.s.i.p.d.ProductMapper.findById       : [6b2438b6afd187fb4ced8a9ba99f986a,f0746e03912a7bea] ==&gt;  Preparing: SELECT id, name, description, price_amount, category_id FROM product_products WHERE id = ?
+2026-12-17 19:32:06.181 DEBUG 3071 --- [    Test worker] c.e.s.i.p.d.ProductMapper.findById       : [6b2438b6afd187fb4ced8a9ba99f986a,f0746e03912a7bea] ==&gt; Parameters: prod-order-1(String)
+2026-12-17 19:32:06.182 DEBUG 3071 --- [    Test worker] c.e.s.i.p.d.ProductMapper.findById       : [6b2438b6afd187fb4ced8a9ba99f986a,f0746e03912a7bea] &lt;==      Total: 1
+2026-12-17 19:32:06.183 DEBUG 3071 --- [    Test worker] c.e.s.i.i.d.I.findByProductId            : [6b2438b6afd187fb4ced8a9ba99f986a,f0746e03912a7bea] ==&gt;  Preparing: SELECT product_id, quantity, version FROM inventory_inventories WHERE product_id = ?
+2026-12-17 19:32:06.184 DEBUG 3071 --- [    Test worker] c.e.s.i.i.d.I.findByProductId            : [6b2438b6afd187fb4ced8a9ba99f986a,f0746e03912a7bea] ==&gt; Parameters: prod-order-1(String)
+2026-12-17 19:32:06.185 DEBUG 3071 --- [    Test worker] c.e.s.i.i.d.I.findByProductId            : [6b2438b6afd187fb4ced8a9ba99f986a,f0746e03912a7bea] &lt;==      Total: 1
+2026-12-17 19:32:06.185 DEBUG 3071 --- [    Test worker] c.e.s.i.i.d.InventoryMapper.update       : [6b2438b6afd187fb4ced8a9ba99f986a,f0746e03912a7bea] ==&gt;  Preparing: UPDATE inventory_inventories SET quantity = ?, version = version + 1 WHERE product_id = ? AND version = ?
+2026-12-17 19:32:06.185 DEBUG 3071 --- [    Test worker] c.e.s.i.i.d.InventoryMapper.update       : [6b2438b6afd187fb4ced8a9ba99f986a,f0746e03912a7bea] ==&gt; Parameters: 8(Integer), prod-order-1(String), 1(Long)
+2026-12-17 19:32:06.186 DEBUG 3071 --- [    Test worker] c.e.s.i.i.d.InventoryMapper.update       : [6b2438b6afd187fb4ced8a9ba99f986a,f0746e03912a7bea] &lt;==    Updates: 1
+2026-12-17 19:32:06.189 DEBUG 3071 --- [    Test worker] c.e.s.i.d.order.OrderMapper.insertOrder  : [6b2438b6afd187fb4ced8a9ba99f986a,f0746e03912a7bea] ==&gt;  Preparing: INSERT INTO order_orders (id, user_id, status, total_amount, ordered_at) VALUES (?, ?, ?, ?, ?)
+2026-12-17 19:32:06.189 DEBUG 3071 --- [    Test worker] c.e.s.i.d.order.OrderMapper.insertOrder  : [6b2438b6afd187fb4ced8a9ba99f986a,f0746e03912a7bea] ==&gt; Parameters: fb113eb9-9596-485d-a4ca-f82e4fa7a023(String), test-user-order(String), ORDERED(String), 2000(Integer), 2026-12-17T19:32:06.188786889(LocalDateTime)
+2026-12-17 19:32:06.190 DEBUG 3071 --- [    Test worker] c.e.s.i.d.order.OrderMapper.insertOrder  : [6b2438b6afd187fb4ced8a9ba99f986a,f0746e03912a7bea] &lt;==    Updates: 1
+2026-12-17 19:32:06.192 DEBUG 3071 --- [    Test worker] c.e.s.i.d.o.O.insertOrderItems           : [6b2438b6afd187fb4ced8a9ba99f986a,f0746e03912a7bea] ==&gt;  Preparing: INSERT INTO order_order_items (order_id, product_id, product_name, price, quantity) VALUES (?, ?, ?, ?, ?)
+2026-12-17 19:32:06.193 DEBUG 3071 --- [    Test worker] c.e.s.i.d.o.O.insertOrderItems           : [6b2438b6afd187fb4ced8a9ba99f986a,f0746e03912a7bea] ==&gt; Parameters: fb113eb9-9596-485d-a4ca-f82e4fa7a023(String), prod-order-1(String), Order Test Product(String), 1000(Integer), 2(Integer)
+2026-12-17 19:32:06.193 DEBUG 3071 --- [    Test worker] c.e.s.i.d.o.O.insertOrderItems           : [6b2438b6afd187fb4ced8a9ba99f986a,f0746e03912a7bea] &lt;==    Updates: 1
+2026-12-17 19:32:06.194 DEBUG 3071 --- [    Test worker] c.e.s.i.o.m.CartMapper.findByUserId      : [6b2438b6afd187fb4ced8a9ba99f986a,f0746e03912a7bea] ==&gt;  Preparing: SELECT id, user_id FROM order_carts WHERE user_id = ?
+2026-12-17 19:32:06.194 DEBUG 3071 --- [    Test worker] c.e.s.i.o.m.CartMapper.findByUserId      : [6b2438b6afd187fb4ced8a9ba99f986a,f0746e03912a7bea] ==&gt; Parameters: test-user-order(String)
+2026-12-17 19:32:06.195 DEBUG 3071 --- [    Test worker] c.e.s.i.o.m.C.findItemsByCartId          : [6b2438b6afd187fb4ced8a9ba99f986a,f0746e03912a7bea] ====&gt;  Preparing: SELECT product_id, quantity FROM order_cart_items WHERE cart_id = ?
+2026-12-17 19:32:06.195 DEBUG 3071 --- [    Test worker] c.e.s.i.o.m.C.findItemsByCartId          : [6b2438b6afd187fb4ced8a9ba99f986a,f0746e03912a7bea] ====&gt; Parameters: 01a2857d-8795-738b-90ba-3592252ff9fb(String)
+2026-12-17 19:32:06.196 DEBUG 3071 --- [    Test worker] c.e.s.i.o.m.C.findItemsByCartId          : [6b2438b6afd187fb4ced8a9ba99f986a,f0746e03912a7bea] &lt;====      Total: 1
+2026-12-17 19:32:06.196 DEBUG 3071 --- [    Test worker] c.e.s.i.o.m.CartMapper.findByUserId      : [6b2438b6afd187fb4ced8a9ba99f986a,f0746e03912a7bea] &lt;==      Total: 1
+2026-12-17 19:32:06.196 DEBUG 3071 --- [    Test worker] c.e.s.i.o.m.CartMapper.deleteCartItems   : [6b2438b6afd187fb4ced8a9ba99f986a,f0746e03912a7bea] ==&gt;  Preparing: DELETE FROM order_cart_items WHERE cart_id = ?
+2026-12-17 19:32:06.197 DEBUG 3071 --- [    Test worker] c.e.s.i.o.m.CartMapper.deleteCartItems   : [6b2438b6afd187fb4ced8a9ba99f986a,f0746e03912a7bea] ==&gt; Parameters: 01a2857d-8795-738b-90ba-3592252ff9fb(String)
+2026-12-17 19:32:06.197 DEBUG 3071 --- [    Test worker] c.e.s.i.o.m.CartMapper.deleteCartItems   : [6b2438b6afd187fb4ced8a9ba99f986a,f0746e03912a7bea] &lt;==    Updates: 1
+2026-12-17 19:32:06.201 DEBUG 3071 --- [    Test worker] c.e.s.i.i.d.I.findByProductId            : [,] ==&gt;  Preparing: SELECT product_id, quantity, version FROM inventory_inventories WHERE product_id = ?
+2026-12-17 19:32:06.201 DEBUG 3071 --- [    Test worker] c.e.s.i.i.d.I.findByProductId            : [,] ==&gt; Parameters: prod-order-1(String)
+2026-12-17 19:32:06.202 DEBUG 3071 --- [    Test worker] c.e.s.i.i.d.I.findByProductId            : [,] &lt;==      Total: 1
+2026-12-17 19:32:06.203 DEBUG 3071 --- [    Test worker] c.e.s.i.o.m.CartMapper.findByUserId      : [,] ==&gt;  Preparing: SELECT id, user_id FROM order_carts WHERE user_id = ?
+2026-12-17 19:32:06.203 DEBUG 3071 --- [    Test worker] c.e.s.i.o.m.CartMapper.findByUserId      : [,] ==&gt; Parameters: test-user-order(String)
+2026-12-17 19:32:06.203 DEBUG 3071 --- [    Test worker] c.e.s.i.o.m.C.findItemsByCartId          : [,] ====&gt;  Preparing: SELECT product_id, quantity FROM order_cart_items WHERE cart_id = ?
+2026-12-17 19:32:06.204 DEBUG 3071 --- [    Test worker] c.e.s.i.o.m.C.findItemsByCartId          : [,] ====&gt; Parameters: 01a2857d-8795-738b-90ba-3592252ff9fb(String)
+2026-12-17 19:32:06.204 DEBUG 3071 --- [    Test worker] c.e.s.i.o.m.C.findItemsByCartId          : [,] &lt;====      Total: 0
+2026-12-17 19:32:06.204 DEBUG 3071 --- [    Test worker] c.e.s.i.o.m.CartMapper.findByUserId      : [,] &lt;==      Total: 1
+2026-12-17 19:32:06.238 DEBUG 3071 --- [    Test worker] c.e.s.i.d.o.O.selectByIdAndUserId        : [6b2438b6460cfca8101aaa7278108b4b,c1f997b3910cdae2] ==&gt;  Preparing: SELECT o.id, o.user_id, o.status, o.total_amount, o.ordered_at, oi.product_id, oi.product_name, oi.price, oi.quantity FROM order_orders o JOIN order_order_items oi ON o.id = oi.order_id WHERE o.id = ? AND o.user_id = ?
+2026-12-17 19:32:06.239 DEBUG 3071 --- [    Test worker] c.e.s.i.d.o.O.selectByIdAndUserId        : [6b2438b6460cfca8101aaa7278108b4b,c1f997b3910cdae2] ==&gt; Parameters: ord-other-1(String), test-user-other(String)
+2026-12-17 19:32:06.240 DEBUG 3071 --- [    Test worker] c.e.s.i.d.o.O.selectByIdAndUserId        : [6b2438b6460cfca8101aaa7278108b4b,c1f997b3910cdae2] &lt;==      Total: 0
+2026-12-17 19:32:06.256 DEBUG 3071 --- [    Test worker] c.e.s.i.d.o.OrderMapper.selectByUserId   : [6b2438b626ecb79dd4abdd80f568872a,0e4839ed7dac2b08] ==&gt;  Preparing: SELECT o.id, o.user_id, o.status, o.total_amount, o.ordered_at, oi.product_id, oi.product_name, oi.price, oi.quantity FROM order_orders o JOIN order_order_items oi ON o.id = oi.order_id WHERE o.user_id = ? ORDER BY o.ordered_at DESC
+2026-12-17 19:32:06.257 DEBUG 3071 --- [    Test worker] c.e.s.i.d.o.OrderMapper.selectByUserId   : [6b2438b626ecb79dd4abdd80f568872a,0e4839ed7dac2b08] ==&gt; Parameters: test-user-order-list(String)
+2026-12-17 19:32:06.259 DEBUG 3071 --- [    Test worker] c.e.s.i.d.o.OrderMapper.selectByUserId   : [6b2438b626ecb79dd4abdd80f568872a,0e4839ed7dac2b08] &lt;==      Total: 1
 </pre>
 <button class="clipboard-copy-btn" aria-label="Copy to clipboard" data-copy-element-id="class-stdout">Copy</button>
 </span>
@@ -181,7 +181,7 @@
 <input id="line-wrapping-toggle" type="checkbox" autocomplete="off"/>
 </label>
 </div>Generated by 
-<a href="https://www.gradle.org">Gradle 9.2.1</a> at Dec 16, 2026, 7:18:05 AM</p>
+<a href="https://www.gradle.org">Gradle 9.2.1</a> at Dec 17, 2026, 7:32:07 PM</p>
 </div>
 </div>
 </body>
