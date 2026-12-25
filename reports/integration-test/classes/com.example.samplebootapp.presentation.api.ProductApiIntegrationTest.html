@@ -41,7 +41,7 @@
 </td>
 <td>
 <div class="infoBox" id="duration">
-<div class="counter">1.858s</div>
+<div class="counter">1.238s</div>
 <p>duration</p>
 </div>
 </td>
@@ -84,19 +84,19 @@
 <tr>
 <td class="success">商品詳細取得APIの統合テスト: 存在するID指定でステータスコード200と正しいJSONレスポンスが返ること</td>
 <td class="success">testGetProductById()</td>
-<td class="success">0.026s</td>
+<td class="success">0.017s</td>
 <td class="success">passed</td>
 </tr>
 <tr>
 <td class="success">商品詳細取得APIの統合テスト: 存在しないID指定でステータスコード404が返ること</td>
 <td class="success">testGetProductByIdNotFound()</td>
-<td class="success">1.441s</td>
+<td class="success">0.998s</td>
 <td class="success">passed</td>
 </tr>
 <tr>
 <td class="success">商品一覧取得APIの統合テスト: ステータスコード200と正しいJSONレスポンスが返ること</td>
 <td class="success">testGetProducts()</td>
-<td class="success">0.391s</td>
+<td class="success">0.223s</td>
 <td class="success">passed</td>
 </tr>
 </table>
@@ -104,8 +104,8 @@
 <div class="tab">
 <h2>Standard output</h2>
 <span class="code">
-<pre id="class-stdout">20:29:19.433 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.example.samplebootapp.presentation.api.ProductApiIntegrationTest]: ProductApiIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
-20:29:19.683 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.example.samplebootapp.SpringBootAppApplication for test class com.example.samplebootapp.presentation.api.ProductApiIntegrationTest
+<pre id="class-stdout">20:25:58.156 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.example.samplebootapp.presentation.api.ProductApiIntegrationTest]: ProductApiIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+20:25:58.336 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.example.samplebootapp.SpringBootAppApplication for test class com.example.samplebootapp.presentation.api.ProductApiIntegrationTest
 
   .   ____          _            __ _ _
  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
@@ -116,35 +116,35 @@
 
  :: Spring Boot ::                (v4.0.1)
 
-2026-12-24 20:29:21.139  INFO 3269 --- [    Test worker] c.e.s.p.api.ProductApiIntegrationTest    : [,] Starting ProductApiIntegrationTest using Java 17.0.21.1 with PID 3269 (started by runner in /home/runner/work/sample-boot-app/sample-boot-app)
-2026-12-24 20:29:21.141 DEBUG 3269 --- [    Test worker] c.e.s.p.api.ProductApiIntegrationTest    : [,] Running with Spring Boot v4.0.1, Spring v7.0.2
-2026-12-24 20:29:21.142  INFO 3269 --- [    Test worker] c.e.s.p.api.ProductApiIntegrationTest    : [,] The following 1 profile is active: &quot;dev&quot;
-2026-12-24 20:29:23.450  WARN 3269 --- [    Test worker] o.m.s.mapper.ClassPathMapperScanner      : [,] Skipping MapperFactoryBean with name 'orderMapper' and 'com.example.samplebootapp.infrastructure.datasource.order.OrderMapper' mapperInterface. Bean already defined with the same name!
-2026-12-24 20:29:23.450  WARN 3269 --- [    Test worker] o.m.s.mapper.ClassPathMapperScanner      : [,] Skipping MapperFactoryBean with name 'inventoryMapper' and 'com.example.samplebootapp.infrastructure.inventory.datasource.InventoryMapper' mapperInterface. Bean already defined with the same name!
-2026-12-24 20:29:23.451  WARN 3269 --- [    Test worker] o.m.s.mapper.ClassPathMapperScanner      : [,] Skipping MapperFactoryBean with name 'cartMapper' and 'com.example.samplebootapp.infrastructure.order.mapper.CartMapper' mapperInterface. Bean already defined with the same name!
-2026-12-24 20:29:23.451  WARN 3269 --- [    Test worker] o.m.s.mapper.ClassPathMapperScanner      : [,] Skipping MapperFactoryBean with name 'categoryMapper' and 'com.example.samplebootapp.infrastructure.product.datasource.CategoryMapper' mapperInterface. Bean already defined with the same name!
-2026-12-24 20:29:23.451  WARN 3269 --- [    Test worker] o.m.s.mapper.ClassPathMapperScanner      : [,] Skipping MapperFactoryBean with name 'productMapper' and 'com.example.samplebootapp.infrastructure.product.datasource.ProductMapper' mapperInterface. Bean already defined with the same name!
-2026-12-24 20:29:23.451  WARN 3269 --- [    Test worker] o.m.s.mapper.ClassPathMapperScanner      : [,] Skipping MapperFactoryBean with name 'memberMapper' and 'com.example.samplebootapp.infrastructure.user.mapper.MemberMapper' mapperInterface. Bean already defined with the same name!
-2026-12-24 20:29:23.453  WARN 3269 --- [    Test worker] o.m.s.mapper.ClassPathMapperScanner      : [,] No MyBatis mapper was found in '[com.example.samplebootapp.infrastructure]' package. Please check your configuration.
-2026-12-24 20:29:23.745  INFO 3269 --- [    Test worker] o.s.cloud.context.scope.GenericScope     : [,] BeanFactory id=1e500df6-84a1-3514-9a50-a3e9503103b5
-2026-12-24 20:29:25.349  INFO 3269 --- [    Test worker] r$InitializeUserDetailsManagerConfigurer : [,] Global AuthenticationManager configured with UserDetailsService bean with name memberUserDetailsService
-2026-12-24 20:29:26.556  INFO 3269 --- [    Test worker] o.s.b.t.m.w.SpringBootMockServletContext : [,] Initializing Spring TestDispatcherServlet ''
-2026-12-24 20:29:26.557  INFO 3269 --- [    Test worker] o.s.t.web.servlet.TestDispatcherServlet  : [,] Initializing Servlet ''
-2026-12-24 20:29:26.564  INFO 3269 --- [    Test worker] o.s.b.a.e.web.EndpointLinksResolver      : [,] Exposing 3 endpoints beneath base path '/actuator'
-2026-12-24 20:29:26.580  INFO 3269 --- [    Test worker] o.s.t.web.servlet.TestDispatcherServlet  : [,] Completed initialization in 22 ms
-2026-12-24 20:29:26.706  INFO 3269 --- [    Test worker] c.e.s.p.api.ProductApiIntegrationTest    : [,] Started ProductApiIntegrationTest in 6.405 seconds (process running for 9.493)
-2026-12-24 20:29:27.814  INFO 3269 --- [    Test worker] com.zaxxer.hikari.HikariDataSource       : [6b2d80a791841066e11418f2d4370b09,7064d452f87b0cbd] SpringHikariCP - Starting...
-2026-12-24 20:29:28.133  INFO 3269 --- [    Test worker] com.zaxxer.hikari.pool.HikariPool        : [6b2d80a791841066e11418f2d4370b09,7064d452f87b0cbd] SpringHikariCP - Added connection org.postgresql.jdbc.PgConnection@19fb7097
-2026-12-24 20:29:28.139  INFO 3269 --- [    Test worker] com.zaxxer.hikari.HikariDataSource       : [6b2d80a791841066e11418f2d4370b09,7064d452f87b0cbd] SpringHikariCP - Start completed.
-2026-12-24 20:29:28.195 DEBUG 3269 --- [    Test worker] c.e.s.i.p.d.ProductMapper.findById       : [6b2d80a791841066e11418f2d4370b09,7064d452f87b0cbd] ==&gt;  Preparing: SELECT id, name, description, price_amount, category_id FROM product_products WHERE id = ?
-2026-12-24 20:29:28.221 DEBUG 3269 --- [    Test worker] c.e.s.i.p.d.ProductMapper.findById       : [6b2d80a791841066e11418f2d4370b09,7064d452f87b0cbd] ==&gt; Parameters: P999(String)
-2026-12-24 20:29:28.248 DEBUG 3269 --- [    Test worker] c.e.s.i.p.d.ProductMapper.findById       : [6b2d80a791841066e11418f2d4370b09,7064d452f87b0cbd] &lt;==      Total: 0
-2026-12-24 20:29:28.513 DEBUG 3269 --- [    Test worker] c.e.s.i.p.d.ProductMapper.search         : [6b2d80a8c4cf9cd117645868a7937b7f,da4611230daef0ea] ==&gt;  Preparing: SELECT id, name, description, price_amount, category_id FROM product_products ORDER BY id
-2026-12-24 20:29:28.513 DEBUG 3269 --- [    Test worker] c.e.s.i.p.d.ProductMapper.search         : [6b2d80a8c4cf9cd117645868a7937b7f,da4611230daef0ea] ==&gt; Parameters: 
-2026-12-24 20:29:28.517 DEBUG 3269 --- [    Test worker] c.e.s.i.p.d.ProductMapper.search         : [6b2d80a8c4cf9cd117645868a7937b7f,da4611230daef0ea] &lt;==      Total: 3
-2026-12-24 20:29:28.728 DEBUG 3269 --- [    Test worker] c.e.s.i.p.d.ProductMapper.findById       : [6b2d80a88b60a789213701ec2282e3c9,59818dcde7fd7508] ==&gt;  Preparing: SELECT id, name, description, price_amount, category_id FROM product_products WHERE id = ?
-2026-12-24 20:29:28.728 DEBUG 3269 --- [    Test worker] c.e.s.i.p.d.ProductMapper.findById       : [6b2d80a88b60a789213701ec2282e3c9,59818dcde7fd7508] ==&gt; Parameters: P001(String)
-2026-12-24 20:29:28.730 DEBUG 3269 --- [    Test worker] c.e.s.i.p.d.ProductMapper.findById       : [6b2d80a88b60a789213701ec2282e3c9,59818dcde7fd7508] &lt;==      Total: 1
+2026-12-25 20:25:59.299  INFO 3214 --- [    Test worker] c.e.s.p.api.ProductApiIntegrationTest    : [,] Starting ProductApiIntegrationTest using Java 17.0.21.1 with PID 3214 (started by runner in /home/runner/work/sample-boot-app/sample-boot-app)
+2026-12-25 20:25:59.302 DEBUG 3214 --- [    Test worker] c.e.s.p.api.ProductApiIntegrationTest    : [,] Running with Spring Boot v4.0.1, Spring v7.0.2
+2026-12-25 20:25:59.303  INFO 3214 --- [    Test worker] c.e.s.p.api.ProductApiIntegrationTest    : [,] The following 1 profile is active: &quot;dev&quot;
+2026-12-25 20:26:01.183  WARN 3214 --- [    Test worker] o.m.s.mapper.ClassPathMapperScanner      : [,] Skipping MapperFactoryBean with name 'orderMapper' and 'com.example.samplebootapp.infrastructure.datasource.order.OrderMapper' mapperInterface. Bean already defined with the same name!
+2026-12-25 20:26:01.183  WARN 3214 --- [    Test worker] o.m.s.mapper.ClassPathMapperScanner      : [,] Skipping MapperFactoryBean with name 'inventoryMapper' and 'com.example.samplebootapp.infrastructure.inventory.datasource.InventoryMapper' mapperInterface. Bean already defined with the same name!
+2026-12-25 20:26:01.183  WARN 3214 --- [    Test worker] o.m.s.mapper.ClassPathMapperScanner      : [,] Skipping MapperFactoryBean with name 'cartMapper' and 'com.example.samplebootapp.infrastructure.order.mapper.CartMapper' mapperInterface. Bean already defined with the same name!
+2026-12-25 20:26:01.183  WARN 3214 --- [    Test worker] o.m.s.mapper.ClassPathMapperScanner      : [,] Skipping MapperFactoryBean with name 'categoryMapper' and 'com.example.samplebootapp.infrastructure.product.datasource.CategoryMapper' mapperInterface. Bean already defined with the same name!
+2026-12-25 20:26:01.183  WARN 3214 --- [    Test worker] o.m.s.mapper.ClassPathMapperScanner      : [,] Skipping MapperFactoryBean with name 'productMapper' and 'com.example.samplebootapp.infrastructure.product.datasource.ProductMapper' mapperInterface. Bean already defined with the same name!
+2026-12-25 20:26:01.184  WARN 3214 --- [    Test worker] o.m.s.mapper.ClassPathMapperScanner      : [,] Skipping MapperFactoryBean with name 'memberMapper' and 'com.example.samplebootapp.infrastructure.user.mapper.MemberMapper' mapperInterface. Bean already defined with the same name!
+2026-12-25 20:26:01.185  WARN 3214 --- [    Test worker] o.m.s.mapper.ClassPathMapperScanner      : [,] No MyBatis mapper was found in '[com.example.samplebootapp.infrastructure]' package. Please check your configuration.
+2026-12-25 20:26:01.381  INFO 3214 --- [    Test worker] o.s.cloud.context.scope.GenericScope     : [,] BeanFactory id=1e500df6-84a1-3514-9a50-a3e9503103b5
+2026-12-25 20:26:02.654  INFO 3214 --- [    Test worker] r$InitializeUserDetailsManagerConfigurer : [,] Global AuthenticationManager configured with UserDetailsService bean with name memberUserDetailsService
+2026-12-25 20:26:03.731  INFO 3214 --- [    Test worker] o.s.b.t.m.w.SpringBootMockServletContext : [,] Initializing Spring TestDispatcherServlet ''
+2026-12-25 20:26:03.732  INFO 3214 --- [    Test worker] o.s.t.web.servlet.TestDispatcherServlet  : [,] Initializing Servlet ''
+2026-12-25 20:26:03.737  INFO 3214 --- [    Test worker] o.s.b.a.e.web.EndpointLinksResolver      : [,] Exposing 3 endpoints beneath base path '/actuator'
+2026-12-25 20:26:03.749  INFO 3214 --- [    Test worker] o.s.t.web.servlet.TestDispatcherServlet  : [,] Completed initialization in 17 ms
+2026-12-25 20:26:03.859  INFO 3214 --- [    Test worker] c.e.s.p.api.ProductApiIntegrationTest    : [,] Started ProductApiIntegrationTest in 5.124 seconds (process running for 7.298)
+2026-12-25 20:26:04.584  INFO 3214 --- [    Test worker] com.zaxxer.hikari.HikariDataSource       : [6b2ed15cac449b0a727e2eef3447cde6,c45e96b53fae8dce] SpringHikariCP - Starting...
+2026-12-25 20:26:04.834  INFO 3214 --- [    Test worker] com.zaxxer.hikari.pool.HikariPool        : [6b2ed15cac449b0a727e2eef3447cde6,c45e96b53fae8dce] SpringHikariCP - Added connection org.postgresql.jdbc.PgConnection@6b0f37dd
+2026-12-25 20:26:04.838  INFO 3214 --- [    Test worker] com.zaxxer.hikari.HikariDataSource       : [6b2ed15cac449b0a727e2eef3447cde6,c45e96b53fae8dce] SpringHikariCP - Start completed.
+2026-12-25 20:26:04.867 DEBUG 3214 --- [    Test worker] c.e.s.i.p.d.ProductMapper.findById       : [6b2ed15cac449b0a727e2eef3447cde6,c45e96b53fae8dce] ==&gt;  Preparing: SELECT id, name, description, price_amount, category_id FROM product_products WHERE id = ?
+2026-12-25 20:26:04.880 DEBUG 3214 --- [    Test worker] c.e.s.i.p.d.ProductMapper.findById       : [6b2ed15cac449b0a727e2eef3447cde6,c45e96b53fae8dce] ==&gt; Parameters: P999(String)
+2026-12-25 20:26:04.894 DEBUG 3214 --- [    Test worker] c.e.s.i.p.d.ProductMapper.findById       : [6b2ed15cac449b0a727e2eef3447cde6,c45e96b53fae8dce] &lt;==      Total: 0
+2026-12-25 20:26:05.023 DEBUG 3214 --- [    Test worker] c.e.s.i.p.d.ProductMapper.search         : [6b2ed15cb246b37f3cb9a07771ac9bfc,dea9265bfc910f69] ==&gt;  Preparing: SELECT id, name, description, price_amount, category_id FROM product_products ORDER BY id
+2026-12-25 20:26:05.024 DEBUG 3214 --- [    Test worker] c.e.s.i.p.d.ProductMapper.search         : [6b2ed15cb246b37f3cb9a07771ac9bfc,dea9265bfc910f69] ==&gt; Parameters: 
+2026-12-25 20:26:05.026 DEBUG 3214 --- [    Test worker] c.e.s.i.p.d.ProductMapper.search         : [6b2ed15cb246b37f3cb9a07771ac9bfc,dea9265bfc910f69] &lt;==      Total: 3
+2026-12-25 20:26:05.166 DEBUG 3214 --- [    Test worker] c.e.s.i.p.d.ProductMapper.findById       : [6b2ed15de81a797fa7bace0e963beb5a,b8dd8a6d4fb87234] ==&gt;  Preparing: SELECT id, name, description, price_amount, category_id FROM product_products WHERE id = ?
+2026-12-25 20:26:05.166 DEBUG 3214 --- [    Test worker] c.e.s.i.p.d.ProductMapper.findById       : [6b2ed15de81a797fa7bace0e963beb5a,b8dd8a6d4fb87234] ==&gt; Parameters: P001(String)
+2026-12-25 20:26:05.167 DEBUG 3214 --- [    Test worker] c.e.s.i.p.d.ProductMapper.findById       : [6b2ed15de81a797fa7bace0e963beb5a,b8dd8a6d4fb87234] &lt;==      Total: 1
 </pre>
 <button class="clipboard-copy-btn" aria-label="Copy to clipboard" data-copy-element-id="class-stdout">Copy</button>
 </span>
@@ -152,7 +152,7 @@
 <div class="tab">
 <h2>Standard error</h2>
 <span class="code">
-<pre id="class-stderr">20:29:20,986 |-WARN in ch.qos.logback.core.model.processor.AppenderModelHandler - Appender named [ASYNC_CONSOLE] not referenced. Skipping further processing.
+<pre id="class-stderr">20:25:59,145 |-WARN in ch.qos.logback.core.model.processor.AppenderModelHandler - Appender named [ASYNC_CONSOLE] not referenced. Skipping further processing.
 </pre>
 <button class="clipboard-copy-btn" aria-label="Copy to clipboard" data-copy-element-id="class-stderr">Copy</button>
 </span>
@@ -165,7 +165,7 @@
 <input id="line-wrapping-toggle" type="checkbox" autocomplete="off"/>
 </label>
 </div>Generated by 
-<a href="https://www.gradle.org">Gradle 9.2.1</a> at Dec 24, 2026, 8:29:35 PM</p>
+<a href="https://www.gradle.org">Gradle 9.2.1</a> at Dec 25, 2026, 8:26:09 PM</p>
 </div>
 </div>
 </body>
